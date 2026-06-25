@@ -4,6 +4,8 @@ A single-page, **zero-build** portfolio site for the engineer → Solutions Engi
 
 Pure static HTML/CSS/JS — open `index.html`, or deploy the folder anywhere.
 
+![SE Portfolio Site — the hero section with the open-to-roles badge, name, positioning statement, and the "Why Solutions Engineering" and DocuSign impact sections](docs/screenshot.png)
+
 ---
 
 ## Preview locally
